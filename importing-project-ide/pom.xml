@@ -8,14 +8,14 @@
     <properties>
         <!-- Prior to JDK 9 and 3.8 Maven versions -->
         <!--
-            <maven.compiler.source>25</maven.compiler.source>
-            <maven.compiler.target>25</maven.compiler.target>
+            <maven.compiler.source>27</maven.compiler.source>
+            <maven.compiler.target>27</maven.compiler.target>
         -->
-        <maven.compiler.release>25</maven.compiler.release>
-        <spring.boot.version>4.0.7</spring.boot.version>
+        <maven.compiler.release>27</maven.compiler.release>
+        <spring.boot.version>4.2.0</spring.boot.version>
         <h2.version>2.2.224</h2.version>
-        <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
-        <maven-surefire-plugin.version>3.5.6</maven-surefire-plugin.version>
+        <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
+        <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
     </properties>
     <dependencies>
         <!-- Main dependencies -->
@@ -51,8 +51,8 @@
     </dependencies>
     <build>
         <plugins>
-            <!-- Pinned for JDK 25: this POM does not inherit Boot's plugin management (no parent/BOM),
-                 so the default-bound plugins would be too old for class-file major 69. -->
+            <!-- Pinned for JDK 27: this POM does not inherit Boot's plugin management (no parent/BOM),
+                 so the default-bound plugins would be too old for class-file major 71. -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
