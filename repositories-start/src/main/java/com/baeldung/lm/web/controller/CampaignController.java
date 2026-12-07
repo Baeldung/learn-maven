@@ -38,7 +38,7 @@ public class CampaignController {
     }
 
     @GetMapping(value = "/{id}")
-    public CampaignDto findOne(@PathVariable Long id) {
+    public CampaignDto findOne(@PathVariable("id") Long id) {
         Campaign model = campaignService.findById(id)
             .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND));
 
@@ -54,7 +54,7 @@ public class CampaignController {
     }
 
     @PutMapping(value = "/{id}")
-    public CampaignDto update(@PathVariable Long id, @RequestBody CampaignDto updatedCampaign) {
+    public CampaignDto update(@PathVariable("id") Long id, @RequestBody CampaignDto updatedCampaign) {
         Campaign model = CampaignDto.Mapper.toModel(updatedCampaign);
         Campaign createdModel = this.campaignService.updateCampaign(id, model)
             .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND));

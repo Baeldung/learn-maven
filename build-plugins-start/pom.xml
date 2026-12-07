@@ -58,14 +58,15 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- Prior to JDK 9 and 3.8 Maven versions -->
         <!--
-            <maven.compiler.source>25</maven.compiler.source>
-            <maven.compiler.target>25</maven.compiler.target>
+            <maven.compiler.source>27</maven.compiler.source>
+            <maven.compiler.target>27</maven.compiler.target>
         -->
-        <maven.compiler.release>25</maven.compiler.release>
-        <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
+        <maven.compiler.release>27</maven.compiler.release>
+        <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-pmd-plugin.version>3.28.0</maven-pmd-plugin.version>
+        <pmd.version>7.26.0</pmd.version>
 
-        <spring.boot.version>4.0.7</spring.boot.version>
+        <spring.boot.version>4.2.0</spring.boot.version>
         <h2.version>2.2.224</h2.version>
     </properties>
 </project>
